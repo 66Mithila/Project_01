@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Electronic Department</title>
+    <link rel="stylesheet" href="juba.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <style>
+        body {
+            font-family: 'Times New Roman', Times, serif;
+        }
+
+        .card {
+            width: 250px;
+            background-color: #ffffff;
+            border: 1px solid #dee2e6;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+            padding-bottom: 15px;
+            margin: 20px auto;
+        }
+
+        .card-header {
+            background-color: #1e6091;
+            color: #ffffff;
+            font-size: 18px;
+            font-weight: 600;
+            padding: 10px;
+            border-radius: 12px 12px 0 0;
+        }
+
+        .card img {
+            width: 200px;
+            height: 200px;
+            border-radius: 8px;
+            margin: 10px 10px;
+        }
+
+        .card h4 {
+            font-size: 14px;
+            margin: 10px 0;
+            color: #333333;
+        }
+
+        .btn {
+            background-color: #0077b6;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            padding: 8px 16px;
+            cursor: pointer;
+            font-size: 14px;
+        }
+
+        i.bi.bi {
+            color: rgb(250, 248, 248);
+        }
+
+        i.bi-youtube {
+            color: rgb(244, 247, 244);
+        }
+
+        .btn:hover {
+            background-color: #00b4d8;
+        }
+    </style>
+</head>
+
+
+
+<body>
+  <!-- Header Start Here -->
+  <div class="container-fluid bgc" style="background-color: #051542;">
+    <div class="row">
+      <div class="col-md-1">
+        <img src="Pic/Cumilla Logo.jpeg" class="img-fluid rounded-pill" width="70" alt="">
+      </div>
+      <div class="col-md-11">
+        <h3 class="text-light title">Cumilla Polytechnic Institute</h3>
+        <h3 class="text-light title">Kotbari, Cumilla</h3>
+      </div>
+    </div>
+  </div>
+
+
+
+  <!-- Navber Start Here -->
+  <nav class="navbar navbar-expand-sm navbar-dark bg-dark canva  sticky-top mx-0"
+    style="background: linear-gradient(540deg,rgba(5, 21, 66, 1) 0%, rgba(5, 21, 66, 0.98) 43%, rgba(5, 100, 181, 1) 100%, rgba(0, 212, 255, 1) 100%);">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="javascript:void(0)"><img src="Pic/cpi.jpg" class="img-fluid rounded-pill" width="50"
+          alt=""></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mynavbar">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mynavbar">
+        <ul class="navbar-nav me-auto">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="about.html">About us</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="contact_us.html">Contact us</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="photo_gallary.html">Photo Gallary</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Academics
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#">Academic Calender </a></li>
+              <li><a class="dropdown-item" href="departments.html">Depertments</a></li>
+              <li><a class="dropdown-item" href="faculty_member.html">Faculty Member</a></li>
+              <li>
+                <hr class="dropdown-divider">
+              </li>
+              <li><a class="dropdown-item" href="#">Something else here</a></li>
+            </ul>
+          </li>
+        </ul>
+        <form class="d-flex">
+          <input class="form-control me-2" type="text" placeholder="Search">
+          <button class="btn btn-primary" type="button">Search</button>
+        </form>
+      </div>
+    </div>
+  </nav>
+  <!-- Navber End Here -->
+
+
+    <!-- Carousel -->
+    <div class="position">
+        <div id="demo" class="carousel slide banner" data-bs-ride="carousel">
+
+            <!-- Indicators/dots -->
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#demo" data-bs-slide-to="0" class="active"></button>
+                <button type="button" data-bs-target="#demo" data-bs-slide-to="1"></button>
+                <button type="button" data-bs-target="#demo" data-bs-slide-to="2"></button>
+            </div>
+
+            <!-- The slideshow/carousel -->
+            <div class=" carousel-inner logo_banner">
+                <div class="carousel-item active">
+                    <img src="Pic/baner1.jpg" alt="Los Angeles" class="d-block w-100" width="960" height="400">
+                </div>
+                <div class="carousel-item">
+                    <img src="Pic/baner2.jpg" alt="Chicago" class="d-block w-100" width="960" height="400">
+                </div>
+                <div class="carousel-item">
+                    <img src="Pic/baner3.jpg" alt="New York" class="d-block w-100" width="960" height="400">
+                </div>
+            </div>
+
+            <!-- Left and right controls/icons -->
+            <button class="carousel-control-prev" type="button" data-bs-target="#demo" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#demo" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+        </div>
+
+        <!-- Carousel end Here -->
+
+        <div class="site_logo">
+            <img src="Pic/cpi.jpg" width="70" height="60" class="img-fluid rounded-pill" alt="">
+            <h3 class="text-light title">Cumilla Polytechnic Institute,Cumilla</h3>
+        </div>
+    </div>
+
+
+
+    <div class="container-fluid" style="margin-top: 20px;">
+        <div class="row">
+            <div class="col-sm-8">
+
+
+                <div>
+                    <h1>Electronic Introduction</h1>
+                    <p>“পৃথিবী এখন হাতের মুঠোয়” এটি এখন বিশ্বের একটি বহুল ব্যবহৃত বাক্য এবং আর একটি জনপ্রিয় শব্দ হলো”
+                        স্মার্ট”। প্রশ্ন হল এমনকোন প্রযুক্তি বিশ্বকে স্মার্ট আরে হাতের মুটোয় নিয়ে আনলো ? সহজ উত্তর হল "
+                        ইলেকট্রনিক প্রযুক্তি"। গত কয়েক দশক ধরে ইলেকট্রনিক প্রযুক্তিতে উল্লেখযোগ্য অগ্রগতি এই স্মার্ট
+                        ওয়ার্ল্ডটি তৈরি করেছে। কম্পিউটার এবং টেলিযোগাযোগ প্রযুক্তির সমন্বয়ে ইলেকট্রনিক্স প্রযুক্তির
+                        ব্যবহার বিশ্বকে সবচেয়ে ছোট করে তুলছে। এর ব্যাপক ব্যবহারের এখন কোনও সীমানা নেই । এক কথায় এর
+                        ব্যবহার রান্নাঘর থেকে শুরুকরে উপগ্রহ পর্যন্ত কোথাও বাকি নেই। এই স্মার্ট ওয়ার্ল্ডের চাহিদা
+                        মেটাতে দেশ-বিদেশে ইলেকট্রনিক্স প্রযুক্তিবিদদের চাহিদা ব্যাপকভাবে বাড়ছে এবং ক্রমবর্ধমান চাহিদাও
+                        অব্যাহত থাকবে। ফলস্বরূপ, ইলেকট্রনিক্স প্রযুক্তির শিক্ষা দক্ষ প্রযুক্তিবিদ থেকে ডিজাইন
+                        ইঞ্জিনিয়ার পর্যন্ত একটি ব্যাপক কার্যকরী শিক্ষায় রূপান্তরিত হচ্ছে।
+
+                        এটি প্রকৃতপক্ষে ইলেকট্রিক্যাল ও ইলেকট্রনিক যন্ত্র, সরঞ্জাম ও সিস্টেমের নকশা, উত্পাদন, ইনস্টলেশন,
+                        পরীক্ষা, পরিষেবা, ব্যবহার এবং নিয়ন্ত্রণের ক্ষেত্রে বৈজ্ঞানিক তত্ত্ব এবং নীতিগুলির প্রয়োগ এবং
+                        বাণিজ্যিক, আবাসিক এবং শিল্প সহ সমস্ত শিল্প জুড়ে এই প্রযুক্তি ব্যবহৃত হয়। তাছাড়া বর্তমানে
+                        অন্যান্য প্রযুক্তির বিভিন্ন নিয়ন্ত্রনকাজের ইলেকট্রিক প্রযুক্তির প্রয়োগ ব্যাপকভাবে ব্যবহৃত হচ্ছে।
+
+                        প্রযুক্তিবিদগণ সাধারণত প্রয়োগকৃত নকশা, পণ্য বিকাশ, ইনস্টলেশন, রক্ষণাবেক্ষণ, উত্পাদন, উত্পাদন,
+                        বা ক্রিয়াকলাপগুলিতে "ইঞ্জিনিয়ারিং দলের" সদস্য হিসাবে কাজ করেন।
+
+                        গ্র্যাজুয়েটসগন ফিল্ড ইঞ্জিনিয়ারিং, গ্রাহক সহায়তা, বিক্রয় ও বিপনন এবং প্রযুক্তি, উত্পাদন,
+                        ইউটিলিটিস এবং টেলিযোগাযোগ সহ বিভিন্ন শিল্পে কাজ সহ প্রযুক্তিগত পরিষেবাদিতে কাজ করতে পারে।
+
+                        কুমিল্লা পলিটেকনিক ইনস্টিটিউটে, বাংলাদেশ কারিগরি শিক্ষা বোর্ডের (বিটিইবি), আগারগাঁও, এর অধীনে
+                        ১৯৯৫ সালে ডিপ্লোমা ইন ইলেকট্রনিক্স প্রযুক্তি চালু করা হয়েছিল। বিটিইবি ইলেকট্রনিক্স প্রযুক্তির
+                        পাঠ্যক্রমটি যথাসময়ে যথাযথভাবে বিকাশ করেছে এবং এর ধারাবাহিকতা চলমান। ডিপ্লোমা ইন ইলেকট্রনিক্স
+                        টেকনোলজি প্রোগ্রাম এক সেমিস্টার শিল্পপ্রতিষ্ঠান সংযুক্তি সহ মোট আটটি সেমিস্টারের সমন্বয়ে
+                        ইলেক্ট্রনিক ইঞ্জিনিয়ার পদে প্রবেশের জন্য শিক্ষার্থীদের প্রস্তুত করার জন্য ডিজাইনকৃত একটি একটি
+                        সিকোয়েন্স। এই শিক্ষা থেকে ছাত্রছাত্রীগণ প্রয়োজনীয় একাডেমিক , প্রায়োগিক বৃত্তিমূলকজ্ঞান ও দক্ষতা
+                        বিকাশ করে চাকুরী অর্জন এবং তা ধরে রাখা বা বিকাশ করতে পারে । বিটিইবি এর এই প্রোগ্রামটি সফল
+                        কর্মসংস্থানের জন্য প্রয়োজনীয় বৈদ্যুতিক তত্ত্ব এবং ব্যবহারিক প্রয়োগগুলির সংমিশ্রণের উপর জোর
+                        দেয় এবং শিক্ষার্থীদের সাধারণক্ষেত্রে কমিউনিকেশন, গনিত বা অন্যান্য আন্তঃব্যক্তিক সম্পর্কের
+                        উন্নয়ন ঘটায় ।
+
+                        একবিংশ শতাব্দীর চ্যালেঞ্জগুলি মোকাবিলা করতে এবং মানসম্মত শিক্ষা প্রদানের মাধ্যমে ডিপ্লোমা
+                        গ্র্যাজুয়েটদের জাতীয় ও আন্তর্জাতিক উভয় চাহিদা পূরণে আমাদের ইলেক্ট্রনিক্সে পেশাদারভাবে
+                        ডিপ্লোমা ইঞ্জিনিয়ার তৈরি করার প্রচেষ্টার অভাব নেই। আমরা আমাদের শিক্ষার্থীদের জন্য গর্বিত যে
+                        তারা জাতীয় ও আন্তর্জাতিক প্রতিযোগিতা এবং চাকরির বাজারে দেশে এবং বিদেশেও স্বীকৃতি অর্জন করছে।
+                        ইলেক্ট্রনিক্স বিভাগ বিভিন্ন অতিরিক্ত ও সহ-পাঠ্যক্রমিক ক্রিয়াকলাপকে উত্সাহ দেয় এবং নিয়মিতভাবে
+                        অধ্যয়ন ট্যুর, শিল্প পরিদর্শন, সেমিনার, কর্মশালা ইত্যাদির আয়োজন করে।
+
+                        শিক্ষার্থী, পিতামাতা, শিক্ষক বা জনগণের কৌতূহলী সদস্য, আপনি যে কেউই হোক না কেন, আমাদের
+                        ওয়েবপেজগুলি দেখার জন্য আপনাকে অনেক ধন্যবাদ এবং আশা করি আপনার আগ্রহের তথ্যটি খুঁজে পেয়েছেন। শেষ
+                        অবধি, আপনার যদি কোনও প্রশ্ন থাকে, দয়া করে আমাদের সাথে যোগাযোগ করতে দ্বিধা করবেন না, এবং আমরা
+                        আপনার প্রতিক্রিয়াকে সানন্দে স্বাগত জানাই।
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="col-sm-4">
+                <div class="sidebar text-center">
+                    <div class="card">
+                        <div class="card-header">সচিব</div>
+                        <img src="https://cumilla.polytech.gov.bd/sites/default/files/files/cumilla.polytech.gov.bd/npfblock//2025-09-08-06-36-9102e2edab8375fb8444ac08ace99a50.jpg"
+                            alt="Principal Photo">
+                        <h4>মুহাম্মদ রফিকুল ইসলাম</h4>
+                        <button class="btn">Details</button>
+                    </div>
+                </div>
+                <div class="sidebar text-center">
+                    <div class="card">
+                        <div class="card-header"> মহাপরিচালক</div>
+                        <img src="https://cumilla.polytech.gov.bd/sites/default/files/files/cumilla.polytech.gov.bd/npfblock//2025-09-08-06-59-a06878633966e1820503da4b25dd6194.png"
+                            alt="Principal Photo">
+                        <h4>আবুল খায়ের মোঃ আক্কাস আলী</h4>
+                        <button class="btn">Details</button>
+                    </div>
+                </div>
+
+                <div class="sidebar text-center">
+                    <div class="card">
+                        <div class="card-header"> অধ্যক্ষ</div>
+                        <img src="https://cumilla.polytech.gov.bd/sites/default/files/files/cumilla.polytech.gov.bd/office_head/31d5d6a9_d6c4_4dab_ae96_4f0105e4cdd1/2025-05-24-19-29-88b388383aa14126f2e537dd9c93f94d.jpeg"
+                            alt="Principal Photo">
+                        <h4>মুহাম্মদ মাজহারুল ইসলাম চৌধুরী</h4>
+                        <button class="btn">Details</button>
+                    </div>
+                </div>
+
+                <div class="sidebar">
+                    <div class="card">
+                        <h4 class="card-header">Google Map</h4>
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d228.79051742431903!2d91.13673626066957!3d23.437069340367866!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x37547f2f94fc6a39%3A0x3cc0e0e8cdfa942f!2sComputer%20Technology!5e0!3m2!1sen!2sbd!4v1760812159536!5m2!1sen!2sbd"
+                            width="200" height="300" style="border:0;" allowfullscreen="" loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+
+                <div class="sidebar">
+                    <div class="card">
+                        <h4 class="card-header">Important Links</h4>
+                        <ul>
+                            <li><a href="https://bteb.gov.bd/">BTEB</a></li>
+                            <li><a href="https://techedu.gov.bd/">DTE</a></li>
+                    </div>
+                    <div class="card">
+                        <div class="card-header">জাতীয় সংগীত</div>
+
+
+                        <audio controls autoplay muted>
+                            <source src="horse.ogg" type="audio/ogg">
+                            <source
+                                src="https://shed.portal.gov.bd/sites/default/files/files/shed.portal.gov.bd/page/252f2bf9_677f_48e7_8546_7cb5287d899d/bd_national_anthem.mp3"
+                                type="audio/mpeg">
+
+                        </audio>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+
+    <!-- Footer Start Here -->
+
+
+
+   <!-- Footer Start Here -->
+  <div style="margin-top: 20px;" class="container-fluid bg-dark text-light">
+    <div class="row" style="background: linear-gradient(0deg,rgba(5, 21, 66, 1) 0%, rgba(5, 21, 66, 0.98) 43%, rgba(5, 100, 181, 1) 100%, rgba(0, 212, 255, 1) 100%);;">
+      <div style="margin-top: 15px;" class="col-md-3">
+        © 2025 Jubayer Islam | All Right Reserved.
+      </div>
+      <div style="margin-top: 15px;" class="col-md-3">
+        <h4>Footer Menu</h4>
+        <ul>
+
+          <li><a href="#"> Home</a></li>
+          <li><a href="contact_us.html">Contact</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="photo_gallary.html">Gallary</a></li>
+        </ul>
+      </div>
+      <div style="margin-top: 15px;" class="col-md-3">
+        <h4>Institute Address</h4>
+        <p><i class="bi bi-geo-alt"></i>Kotbari, Cumilla</p>
+        <p><i class="bi bi-envelope-arrow-up"></i> 12jubayerislam@gmail.com</p>
+      </div>
+      <div style="margin-top: 15px;" class="col-md-3">
+
+        <h4>Social Links</h4>
+
+        <a href="https://www.facebook.com/12jubayerisla" target="_blank" class="btn btn-success">
+          <i class="bi bi-facebook"></i> Follow us</a>
+
+        <a href="https://wa.me/8801926655939" target="_blank" class="btn btn-success">
+          <i class="bi bi-whatsapp"></i> Chat on WhatsApp</a>
+
+        <a href="https://m.me/12jubayerisla" target="_blank" class="btn btn-success">
+          <i class="bi bi-messenger"></i></i> Chat on Messenger</a>
+
+        <a style="margin-top: 10px;" href="https://www.instagram.com/jubayer_islam_63?igsh=MWpjczkwb2RmYXk3eg=="
+          target="_blank" class="btn btn-success">
+          <i class="bi bi-instagram"></i></i> Follow us</a>
+
+        <a href="https://www.youtube.com/@jubayerislam1935" target="_blank" class="btn btn-success">
+          <i class="bi bi-youtube"></i></i> Follow us</a>
+
+      </div>
+    </div>
+  </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>

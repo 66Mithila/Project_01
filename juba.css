@@ -1,0 +1,599 @@
+.dep {
+    background-color: #396e79;
+}
+.bgc {
+    background-color: #34495e;
+
+}
+
+.title {
+    text-shadow: 2px 2px 2px #CE5937;
+}
+
+.p_ple {
+    color: red;
+    background-color: green;
+    text-align: center;
+    margin-top: -1px;
+    padding: 8px;
+    font-weight: 700;
+}
+
+i.bi.bi {
+    color: rgb(250, 248, 248);
+}
+
+i.bi-youtube {
+    color: rgb(235, 235, 241);
+}
+
+.btn:hover {
+    background-color: #00b4d8;
+}
+
+.position {
+    position: relative;
+
+}
+
+.site_logo {
+    position: absolute;
+    /* z-index: 10;   */
+    color: rgb(241, 233, 233);
+    text-shadow: #396e79;
+    left: 100px;
+    top: 200px;
+    display: flex;
+
+}
+
+.site_logo h3 {
+    margin-top: 25px;
+    margin-left: 11px;
+    font-weight: 700;
+}
+
+/* .logo_banner{
+    position: relative;
+    z-index: 1;
+} */
+.admin_notice {
+
+    background-color: rgb(137, 168, 168);
+    border: 1px solid #414549;
+    padding-left: 60px;
+    padding-top: 10px;
+}
+
+.p_ple_msg {
+    margin-top: 10px;
+}
+
+.p_ple_msg p {
+    margin: 5px;
+}
+
+.p_ple_msg h3 {
+    background-color: #adb1b5;
+    padding: 10px;
+}
+
+
+
+@keyframes slide {
+    0%, 20.833333% {
+        opacity: 0;
+    }
+    4.166666%, 16% {
+        opacity: 1;
+    }
+}
+
+:root{
+    --total-time: 24s;
+    --total-photo: 6;
+}
+
+.img-screen {
+    position: relative;
+    width: 80vw;
+    aspect-ratio: 5 / 3;
+    overflow: hidden;
+    margin: auto;
+    > img{
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        object-fit: cover;
+        z-index: 1;
+        opacity: 0;
+        
+        animation: slide var(--total-time) linear infinite;
+        &:nth-child(2){ animation-delay: calc(var(--total-time)/var(--total-photo)); }
+        &:nth-child(3){ animation-delay: calc(var(--total-time)/var(--total-photo)*2); }
+        &:nth-child(4){ animation-delay: calc(var(--total-time)/var(--total-photo)*3); }
+        &:nth-child(5){ animation-delay: calc(var(--total-time)/var(--total-photo)*4); }
+        &:nth-child(6){ animation-delay: calc(var(--total-time)/var(--total-photo)*5); }
+    }
+}
+
+/* পুরো পেজের জন্য মৌলিক স্টাইল */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #bba89e0e; /* হালকা ধূসর ব্যাকগ্রাউন্ড */
+    margin: 20px;
+    padding: 0;
+}
+
+/* প্রধান শিরোনামের স্টাইল */
+h1 {
+    color: #333;
+    font-size: 24px;
+    margin-bottom: 20px;
+    font-weight: 500;
+}
+
+/* পুরো মেনু কন্টেইনারের স্টাইল */
+.tech-menu {
+    display: flex; /* বাটনগুলোকে পাশাপাশি দেখানোর জন্য */
+    flex-wrap: wrap; /* স্ক্রিনের প্রস্থ কমে গেলে পরের লাইনে যাওয়ার জন্য */
+    gap: 10px; /* বাটনগুলোর মধ্যে ফাঁকা স্থান */
+}
+
+/* প্রতিটি বাটনের (anchor tag) মৌলিক স্টাইল */
+.tech-button {
+    text-decoration: none; /* লিংক আন্ডারলাইন সরিয়ে দেয় */
+    color: #333; /* টেক্সট কালার */
+    background-color: #e9e9e9; /* বাটনের হালকা ধূসর ব্যাকগ্রাউন্ড */
+    border: 1px solid #ccc; /* হালকা বর্ডার */
+    padding: 8px 15px; /* ভেতরের প্যাডিং */
+    border-radius: 4px; /* কোণা সামান্য গোলাকার */
+    font-size: 14px;
+    transition: background-color 0.2s, border-color 0.2s; /* হোভার ইফেক্টের জন্য মসৃণ পরিবর্তন */
+    white-space: nowrap; /* টেক্সট যাতে না ভাঙে */
+}
+
+/* হোভার (মাউস নিয়ে গেলে) স্টাইল */
+.tech-button:hover {
+    background-color: #dcdcdc; /* হালকা গাঢ় ধূসর ব্যাকগ্রাউন্ড */
+    border-color: #bbb;
+}
+
+/* 'সকল শিক্ষকবর্গ' বাটনের জন্য অতিরিক্ত স্টাইল (যদি প্রয়োজন হয়) */
+.all-teachers {
+    /* আপনি চাইলে এটিতে অন্য রঙ দিতে পারেন, তবে চিত্রে এটি একই রকম */
+    /* যেমন: background-color: #f0f8ff; */
+}
+
+/* 'ননটেক বিভাগ' বাটনের জন্য অতিরিক্ত স্টাইল (যদি প্রয়োজন হয়) */
+.non-tech {
+    /* আপনি চাইলে এটিতে অন্য রঙ দিতে পারেন, তবে চিত্রে এটি একই রকম */
+}
+
+/* পুরো পেজের জন্য মৌলিক স্টাইল */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff; 
+    margin: 20px;
+    padding: 0;
+}
+
+/* প্রধান শিরোনামের স্টাইল */
+h1 {
+    color: #333;
+    font-size: 24px;
+    font-weight: 500;
+    margin-bottom: 5px;
+}
+
+h2 {
+    color: #444;
+    font-size: 20px;
+    font-weight: 600;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+/* শিক্ষক কার্ড কন্টেইনার */
+.teacher-list-container {
+    max-width: 1000px; /* পেজের প্রস্থ নিয়ন্ত্রণ */
+    margin: 0 auto;
+}
+
+/* প্রতিটি শিক্ষকের কার্ডের স্টাইল */
+.teacher-card {
+    display: flex;
+    border: 1px solid #ddd;
+    
+    background-color: #fcfcfc;
+}
+
+/* সিরিয়াল নম্বর ও ছবি ধারণকারী বাম অংশ */
+.card-left {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-right: 1px solid #ddd;
+    padding: 10px 15px;
+    background-color: #f9f9f9;
+}
+
+.serial {
+    font-size: 16px;
+    font-weight: bold;
+    color: #555;
+    margin-bottom: 10px;
+}
+
+.teacher-photo {
+    width: 80px; 
+    height: 100px; /* চিত্রের মতো অনুপাত বজায় রাখার জন্য */
+    object-fit: cover;
+    border: 1px solid #ccc;
+}
+
+/* তথ্য টেবিল ধারণকারী ডান অংশ */
+.card-right {
+    flex-grow: 1; /* বাকি স্থান দখল করবে */
+    padding: 10px;
+}
+
+/* ভেতরের তথ্যের টেবিলের স্টাইল */
+.teacher-info-table {
+    width: 100%;
+    border-collapse: collapse; /* বর্ডারগুলোকে একসাথে মিশিয়ে দেয় */
+    font-size: 14px;
+}
+
+.teacher-info-table tr {
+    /* এটি চিত্রের মতো অনুভূমিক রেখা দেয় */
+    border-bottom: 1px solid #eee; 
+}
+
+/* টেবিলের সেলগুলির স্টাইল */
+.teacher-info-table td {
+    padding: 5px 8px;
+    vertical-align: top;
+}
+
+/* বাম কলামের লেবেল (নাম, পদবী, ইত্যাদি) */
+.teacher-info-table .label {
+    width: 15%; /* লেবেল কলামের প্রস্থ */
+    font-weight: bold;
+    color: #666;
+    background-color: #f5f5f5; /* হালকা ব্যাকগ্রাউন্ড */
+    border-right: 1px solid #ddd;
+}
+
+/* মাঝের কলামের মান (শিক্ষকের নাম, পদবীর মান, ইত্যাদি) */
+.teacher-info-table .value {
+    width: 35%; /* মান কলামের প্রস্থ */
+}
+
+/* ডান কলামের লেবেল (Download Vcard, রুম নম্বর, ইত্যাদি) */
+.teacher-info-table .info-right-label {
+    width: 15%; /* লেবেল কলামের প্রস্থ */
+    font-weight: bold;
+    color: #666;
+    background-color: #f5f5f5;
+    border-left: 1px solid #ddd;
+    border-right: 1px solid #ddd;
+}
+
+/* ডানের কলামের মান (মোবাইল নম্বর, রুম নম্বরের মান) */
+.teacher-info-table .info-right-value {
+    width: 35%; /* মান কলামের প্রস্থ */
+}
+
+/* শেষ row-টির নিচের বর্ডার মুছে ফেলা */
+.teacher-info-table tr:last-child {
+    border-bottom: none;
+}
+
+/* বেসিক রিসেট এবং ফন্ট */
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f0f2f5;
+    color: #333;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 40px auto;
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+}
+
+/* হেডিং স্টাইল */
+.page-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.page-header h1 {
+    font-size: 2.2em;
+    color: #007bff;
+    margin-bottom: 5px;
+}
+
+.page-header h2 {
+    font-size: 1.6em;
+    color: #555;
+    border-bottom: 3px solid #007bff;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+/* টেবিল স্টাইল */
+.institute-data {
+    width: 100%;
+    border-collapse: separate; /* বর্ডার সেপারেশন ব্যবহার করে আধুনিক লুক */
+    border-spacing: 0;
+    font-size: 1.05em;
+    overflow: hidden; /* রাউন্ডেড কর্নার নিশ্চিত করার জন্য */
+    border-radius: 8px;
+}
+
+.institute-data td {
+    padding: 15px 20px;
+    border-bottom: 1px solid #e0e0e0;
+    vertical-align: top;
+}
+
+/* লেবেল (বাম দিক) স্টাইল */
+.institute-data .label {
+    background-color: #e9f5ff; /* হালকা নীল ব্যাকগ্রাউন্ড */
+    font-weight: bold;
+    color: #0056b3; /* গাঢ় নীল টেক্সট */
+    width: 30%; /* লেবেলের জন্য নির্দিষ্ট প্রস্থ */
+}
+
+/* মান (ডান দিক) স্টাইল */
+.institute-data .value {
+    background-color: #ffffff;
+    color: #333;
+    width: 20%;
+}
+
+/* পুরো প্রস্থের রো-এর স্টাইল (যেমন - অবস্থান ও পরিবেশ) */
+.institute-data .full-width {
+    background-color: #007bff;
+    color: #ffffff;
+    text-align: center;
+    font-size: 1.1em;
+    padding: 10px 20px;
+    /* পুরো প্রস্থের রো এর জন্য বর্ডার রিসেট */
+    border-left: none;
+    border-right: none;
+}
+
+.institute-data .full-details {
+    text-align: justify;
+    background-color: #f9f9f9;
+    font-style: italic;
+}
+
+/* হোভার এফেক্ট */
+.institute-data tr:not(:has(.full-width, .full-details)):hover .label,
+.institute-data tr:not(:has(.full-width, .full-details)):hover .value {
+    background-color: #f0f8ff; /* হোভারে হালকা নীল রঙ */
+    transition: background-color 0.3s ease;
+}
+
+/* টেবিলের শেষ রো এর বর্ডার সরিয়ে দেওয়া */
+.institute-data tbody tr:last-child td {
+    border-bottom: none;
+}
+
+/* styles.css */
+
+/* বেসিক রিসেট এবং ফন্ট */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    padding: 20px;
+    margin: 0;
+    line-height: 1.5;
+}
+
+/* প্রধান কার্ড লেআউট */
+.profile-card {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    
+    padding: 10px;
+    display: flex; /* ছবি এবং টেবিলকে পাশাপাশি রাখতে Flexbox ব্যবহার */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* ছবির অংশ */
+.profile-image-container {
+    width: 150px;
+    height: 150px;
+    margin-right: 15px; /* টেবিল থেকে ছবির দূরত্ব */
+    flex-shrink: 0; /* ছবি যেন ছোট না হয়ে যায় */
+    overflow: hidden; /* যদি প্রয়োজন হয় */
+}
+
+.profile-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* ছবি ঠিকমতো বসার জন্য */
+    display: block;
+    border-radius: 3px; /* সামান্য গোলাকার কোণা */
+}
+
+/* টেবিল সমূহের কন্টেইনার */
+.profile-details {
+    flex-grow: 1;
+    display: flex; /* ভেতরের দুটি টেবিলকে পাশাপাশি রাখতে */
+    border: 1px solid #eee; /* পুরো টেবিল সেটের বর্ডার */
+}
+
+/* তথ্য টেবিল এবং যোগাযোগের টেবিল */
+.info-table, .contact-table {
+    width: 50%; /* দুটি টেবিলকে প্রায় সমান ভাগে ভাগ করা */
+    border-collapse: collapse;
+}
+
+/* বাম দিকের তথ্য টেবিলের স্টাইল */
+.info-table {
+    border-right: 1px solid #eee; /* দুটি টেবিলের মাঝে বিভাজক */
+}
+
+/* টেবিলের সাধারণ সেল স্টাইল */
+.info-table td, .contact-table td {
+    padding: 8px;
+    text-align: left;
+    font-size: 14px;
+    border: none; /* ডিফল্ট বর্ডার সরিয়ে দেওয়া */
+}
+
+/* লেবেল (বাম কলাম) স্টাইল */
+.label {
+    width: 90px; /* লেবেলের জন্য একটি নির্দিষ্ট স্থান */
+    font-weight: bold;
+    background-color: #f9f9f9;
+    border-right: 1px solid #eee; /* লেবেল ও ডেটা সেলের মাঝের বিভাজক */
+}
+
+/* প্রতিটি রো-এর জন্য নিচের বর্ডার */
+.info-table tr, .contact-table tr {
+    border-bottom: 1px solid #eee;
+}
+.info-table tr:last-child, .contact-table tr:last-child {
+    border-bottom: none; /* শেষ রো-তে বর্ডার লাগবে না */
+}
+
+/* Download Vcard সেকশন */
+.vcard-link {
+    text-align: center;
+    background-color: #e9e9e9;
+    font-weight: bold;
+    color: #333;
+    cursor: pointer;
+    border-bottom: 1px solid #eee !important;
+}
+
+
+
+
+
+
+
+
+/* কন্টেইনার ডিজাইন */
+.notice-container {
+    width: 100%;
+    max-width: 700px;
+    background-color: #f9fdfd; /* হালকা সায়ান-গ্রে ব্যাকগ্রাউন্ড */
+    border: 1px solid #adc2c2;
+    border-radius: 4px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    overflow: hidden;
+}
+
+/* হেডার অংশ */
+.notice-header {
+    background-color: #1a73e8; /* আপনার ছবির মতো নীল রঙ */
+    color: white;
+    padding: 12px 20px;
+    font-size: 18px;
+}
+
+.notice-header h2 {
+    margin: 0;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+/* নোটিশ তালিকা */
+.notice-body ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.notice-body li {
+    padding: 12px 20px;
+    border-bottom: 1px dashed #ccc;
+    display: flex;
+    align-items: flex-start;
+    transition: background 0.3s;
+}
+
+.notice-body li:last-child {
+    border-bottom: none;
+}
+
+.notice-body li:hover {
+    background-color: #eef4fb; /* হোভার করলে হালকা নীল হবে */
+}
+
+/* লিংক ডিজাইন */
+.notice-body li a {
+    text-decoration: none;
+    color: #333;
+    font-size: 15px;
+    line-height: 1.5;
+    flex: 1;
+}
+
+.notice-body li a:hover {
+    color: #0056b3;
+    text-decoration: underline;
+}
+
+/* 'New' ট্যাগের জন্য ডিজাইন */
+.new-tag {
+    background-color: #ff0000;
+    color: white;
+    font-size: 10px;
+    padding: 2px 6px;
+    border-radius: 3px;
+    margin-left: 10px;
+    text-transform: uppercase;
+    animation: blink 1s infinite;
+}
+
+/* ব্লিঙ্কিং এনিমেশন */
+@keyframes blink {
+    0% { opacity: 1; }
+    50% { opacity: 0.5; }
+    100% { opacity: 1; }
+}
+
+/* ফুটার বা বাটন অংশ */
+.notice-footer {
+    padding: 15px;
+    text-align: right;
+    background: #f1f1f1;
+}
+
+.view-all-btn {
+    background-color: #1a73e8;
+    color: white;
+    padding: 8px 15px;
+    text-decoration: none;
+    border-radius: 4px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.view-all-btn:hover {
+    background-color: #1557b0;
+}
+
+
+
+
+
+
+
+
